@@ -22,7 +22,7 @@ class TempSensor(Sensor):
     def get_reading(self):
         print(f"[{self.name}] Reading: 24.5°C")
 
-ph_sensor = PHSensor()
+ph_sensor = Sensor()
 temp_sensor = TempSensor()
 
 print("\n--- Lab Inventory System ---")
